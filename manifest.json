@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Aesthetic Pomodoro Timer",
+  "version": "1.0",
+  "description": "A beautiful and simple Pomodoro timer to help you focus.",
+  "permissions": ["storage", "notifications"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

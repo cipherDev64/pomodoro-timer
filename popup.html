@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aesthetic Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+  <div class="top-controls">
+    <button id="settings-btn" class="btn text-btn settings-btn">Settings</button>
+    <label class="toggle-switch">
+      <input type="checkbox" id="dark-mode-toggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="timer-container">
+    <div class="timer-mode">
+      <button id="pomodoro-btn" class="btn mode-btn active">Pomodoro</button>
+      <button id="short-break-btn" class="btn mode-btn">Short Break</button>
+      <button id="long-break-btn" class="btn mode-btn">Long Break</button>
+    </div>
+    <div class="timer-display">
+      <span id="time">25:00</span>
+    </div>
+    <div class="timer-controls">
+      <button id="start-stop-btn" class="btn control-btn">START</button>
+      <button id="reset-btn" class="btn control-btn text-btn">Reset</button>
+    </div>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div id="settings-modal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Settings</h2>
+    <div class="setting">
+      <label for="pomodoro-duration">Pomodoro (min)</label>
+      <input type="number" id="pomodoro-duration" min="1">
+    </div>
+    <div class="setting">
+      <label for="short-break-duration">Short Break (min)</label>
+      <input type="number" id="short-break-duration" min="1">
+    </div>
+    <div class="setting">
+      <label for="long-break-duration">Long Break (min)</label>
+      <input type="number" id="long-break-duration" min="1">
+    </div>
+    <button id="save-settings-btn" class="btn">Save</button>
+  </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
